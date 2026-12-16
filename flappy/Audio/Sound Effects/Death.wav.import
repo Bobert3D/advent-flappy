@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dl24iu6evc6hx"
+path="res://.godot/imported/Death.wav-be8a72380ad7c7cfdc6c6b9ba218e656.sample"
+
+[deps]
+
+source_file="res://Audio/Sound Effects/Death.wav"
+dest_files=["res://.godot/imported/Death.wav-be8a72380ad7c7cfdc6c6b9ba218e656.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

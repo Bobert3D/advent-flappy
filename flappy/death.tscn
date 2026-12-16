@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dgufdh76846qx"]
+
+[ext_resource type="Script" uid="uid://b6w8uxea1nk03" path="res://score.gd" id="1_531me"]
+[ext_resource type="Texture2D" uid="uid://pslj51i01uyv" path="res://Sprites/Game Objects/Ostacolo_Up.png" id="1_qemge"]
+[ext_resource type="Texture2D" uid="uid://bbx8otsbab7fw" path="res://Sprites/Game Objects/Obstacle_Down.png" id="2_lf77f"]
+
+[node name="Node2D" type="Node2D" unique_id=1441031099]
+script = ExtResource("1_531me")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2057561274]
+position = Vector2(0, -349)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1281210976]
+texture = ExtResource("1_qemge")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1379589041]
+polygon = PackedVector2Array(-45, -20, -59, -70, -70, -171, 41, -168, 35, -89, 8, 179, -18, 54, -25, 7)
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1585896408]
+position = Vector2(0, 234)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2" unique_id=1897029496]
+texture = ExtResource("2_lf77f")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=1466125852]
+position = Vector2(-25, 0)
+rotation = 3.1415927
+polygon = PackedVector2Array(-77.000015, -173, 46.999985, -174, 37, -45, -7, -1, -21.999994, 64, -31.999985, 169, -52.999992, 75, -61, -17)

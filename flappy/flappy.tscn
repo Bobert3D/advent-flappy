@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cikheq5yki0y0"]
+
+[ext_resource type="Script" uid="uid://di830dw80yvb1" path="res://idk-player.gd" id="1_oi3m7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3xjb"]
+
+[node name="Node2D" type="Node2D" unique_id=1970611313]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=863658637]
+motion_mode = 1
+script = ExtResource("1_oi3m7")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=2025224753]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=946299192]
+shape = SubResource("RectangleShape2D_n3xjb")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=262159291]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
